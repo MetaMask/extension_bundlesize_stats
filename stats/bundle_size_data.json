@@ -81949,5 +81949,15 @@
     "unzipped": 76388920,
     "zip": 23490418,
     "timestamp": 1796652765570
+  },
+  "1dc16228f08855491bd6d4cd042bad0c16660b3e": {
+    "background": 15868489,
+    "ui": 18983698,
+    "common": 0,
+    "other": 5828932,
+    "contentScripts": 3280270,
+    "unzipped": 76420020,
+    "zip": 23511015,
+    "timestamp": 1796652922814
   }
 }
